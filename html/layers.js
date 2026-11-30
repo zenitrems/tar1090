@@ -876,14 +876,25 @@ function createBaseLayers() {
         });
     };
 
-    //ENR 2.1 
+    //ENR 2.1
+    custom_layers.push(
+        createGeoJsonLayer(
+            'MEXICO FIR',
+            'mexico_fir',
+            'geojson/MMFR/FIR_Mexico.geojson',
+            'rgba(0,0,0,0)',
+            'rgba(255, 0, 0, 0.5)',
+            false
+        )
+    );
+
     custom_layers.push(
         createGeoJsonLayer(
             'MERIDA CTA',
             'meridacta',
             'geojson/MMFR/MERIDA_CTA.geojson',
             'rgba(0,0,0,0)',
-            'rgba(251, 255, 0, 0.69)',
+            'rgba(0, 110, 255, 0.5)',
             false
         )
     );
